@@ -2,6 +2,8 @@
 
 Nate, operator of the **BIKES** Cardano stake pool (bare metal, Chicago). This page collects my post-quantum and cryptography work for Cardano's Plutus: measured costs, test vectors and draft proposals.
 
+**Start here:** [Post-quantum Cardano, today](https://github.com/cardanochest/post-quantum-cardano): what can protect ADA from quantum computers now, what it costs, and what builtins would change.
+
 All costs are measured with the `uplc-judge` from [improve.blue](https://github.com/Ryun1/improve.blue) (Ryun1) using its pinned PV11 mainnet cost model. A transaction's limits are 10B CPU and 16.5M memory.
 
 ## Repositories
