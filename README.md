@@ -1,0 +1,24 @@
+# cardanochest
+
+Nate, operator of the **BIKES** Cardano stake pool (bare metal, Chicago). This page collects my post-quantum and cryptography work for Cardano's Plutus: measured costs, test vectors and draft proposals.
+
+All costs are measured with the `uplc-judge` from [improve.blue](https://github.com/Ryun1/improve.blue) (Ryun1) using its pinned PV11 mainnet cost model. A transaction's limits are 10B CPU and 16.5M memory.
+
+## Repositories
+
+| Repo | What it is | Headline result |
+|---|---|---|
+| [plutus-falcon](https://github.com/cardanochest/plutus-falcon) | Falcon-512 signature verification in a Plutus script | 0.560 ADA with ETHFALCON's Keccak-PRNG hash; 1.32 ADA with standard SHAKE256. Both fit one transaction |
+| [plutus-keccak-builtin](https://github.com/cardanochest/plutus-keccak-builtin) | Draft proposal for a Keccak-f[1600] permutation builtin | One permutation costs ~0.084 ADA in a script today, so at most 16 fit in one transaction; ML-DSA-44 needs ~99 |
+| [plutus-secp256r1](https://github.com/cardanochest/plutus-secp256r1) | Draft proposal for a P-256 (passkey / WebAuthn) signature builtin | One check costs 0.744 ADA in hand-written UPLC and 0.918 ADA (66% of a transaction's memory) in plain Aiken, against ~0.003 ADA for the existing secp256k1 builtin |
+| [aiken-wots-c](https://github.com/cardanochest/aiken-wots-c) | WOTS+C one-time signature verifier in Aiken (spike for improve.blue #50) | 0.0780 ADA at S = 640; exact signer grinding table; SHA-256 vs Blake2b-256 compared end to end |
+| [kes-pq-header-spike](https://github.com/cardanochest/kes-pq-header-spike) | Working CompactSumKES with ML-DSA-44 leaves (spike for improve.blue #51) | 3,924-byte header signature at all 64 periods, under the 5,000-byte MBHS-01 cap (plain SumKES: 5,364); verify ~129 µs |
+
+## improve.blue challenges
+
+- **aiken-lms** (LMS signatures in Plutus V3): entries `cardanochest-one-stride` (PR #38) and `cardanochest-marker-byte` (PR #42), each audited against an extended set of reject cases beyond the judge's own.
+- **plutus-slh-dsa** (SLH-DSA signatures in Plutus V3): entry submitted.
+
+## Credits
+
+The challenges, judge and cost model are by Ryun1 / improve.blue. Each repository lists the papers, specifications and people its work builds on. Research, code and measurements were done with Claude (Anthropic) as an AI assistant.
