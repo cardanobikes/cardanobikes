@@ -13,6 +13,7 @@ All costs are measured with the `uplc-judge` from [improve.blue](https://github.
 | [plutus-secp256r1](https://github.com/cardanochest/plutus-secp256r1) | Draft proposal for a P-256 (passkey / WebAuthn) signature builtin | One check costs 0.744 ADA in hand-written UPLC and 0.918 ADA (66% of a transaction's memory) in plain Aiken, against ~0.003 ADA for the existing secp256k1 builtin |
 | [aiken-wots-c](https://github.com/cardanochest/aiken-wots-c) | WOTS+C one-time signature verifier in Aiken (spike for improve.blue #50) | 0.0780 ADA at S = 640; exact signer grinding table; SHA-256 vs Blake2b-256 compared end to end |
 | [kes-pq-header-spike](https://github.com/cardanochest/kes-pq-header-spike) | Working post-quantum KES with ML-DSA-44 leaves, three layouts (spike for improve.blue #51) | 3,924-byte header signature with a hashed leaf key, under the 5,000-byte MBHS-01 cap. Ported as is, cardano-base's CompactSumKES is 5,204 and SumKES 5,364, both over it |
+| [cardano-pq-vault](https://github.com/cardanochest/cardano-pq-vault) | Post-quantum vault: ADA locked under one-time WOTS+C keys that rotate on every spend, the Cardano counterpart of Solana's Winternitz Vault | 0.0860 ADA to execute per spend, measured with a full ScriptContext; about 0.38 ADA in total fees (estimate) |
 
 ## improve.blue challenges
 
