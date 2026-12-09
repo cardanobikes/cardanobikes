@@ -15,6 +15,7 @@ All costs are measured with the `uplc-judge` from [improve.blue](https://github.
 | [kes-pq-header-spike](https://github.com/cardanochest/kes-pq-header-spike) | Working post-quantum KES with ML-DSA-44 leaves, three layouts (spike for improve.blue #51) | 3,924-byte header signature with a hashed leaf key, under the 5,000-byte MBHS-01 cap. Ported as is, cardano-base's CompactSumKES is 5,204 and SumKES 5,364, both over it |
 | [cardano-pq-vault](https://github.com/cardanochest/cardano-pq-vault) | Post-quantum vault: each one-time WOTS+C key has its own address, and funds move to a new key on every spend; the Cardano counterpart of Solana's Winternitz Vault | 0.0868 ADA to execute per spend, measured with a full ScriptContext; sweeping deposits checks the signature once (two for 0.0903 ADA); about 0.39 ADA in total fees (estimate) |
 | [cardano-passkey-wallet](https://github.com/cardanochest/cardano-passkey-wallet) | Script wallet controlled by a passkey (Face ID, Touch ID, security key), with no secp256r1 builtin | 0.732 ADA to execute per spend (52% of a transaction's memory), one passkey check per transaction, checked with a real Touch ID passkey; P-256 alone 0.724 ADA in plain Aiken with inversion hints |
+| [cardano-falcon-wallet](https://github.com/cardanochest/cardano-falcon-wallet) | Post-quantum wallet with a reusable address: Falcon-512 (many-time), one signature check per transaction | 0.566 ADA to execute per spend (31% of a transaction's memory) with the ETHFALCON hash; 1.327 ADA with standard SHAKE256 Falcon |
 
 ## improve.blue challenges
 
