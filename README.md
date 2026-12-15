@@ -1,3 +1,5 @@
+[![BIKES Cardano stake pool](assets/bikes-header.png)](https://www.cardanobikes.com)
+
 # cardanobikes
 
 *Formerly **cardanochest**: improve.blue records, submission ids and the wallets' on-chain domain tags keep that name.*
