@@ -2,9 +2,15 @@
 
 # BIKES Cardano Stake Pool
 
-*Formerly **cardanochest**: improve.blue records, submission ids and the wallets' on-chain domain tags keep that name.*
-
 Nate, operator of the **BIKES** Cardano stake pool (bare metal, Chicago). This page collects my post-quantum and cryptography work for Cardano's Plutus: measured costs, test vectors and draft proposals.
+
+## Delegate to BIKES
+
+Ticker **BIKES** · `pool1xdgzul0qespnz56zzrckwf4hcryyql9ypc4tya2dlu9a22h43ag`
+
+[cardanobikes.com](https://www.cardanobikes.com) · [pool.pm](https://pool.pm/pool1xdgzul0qespnz56zzrckwf4hcryyql9ypc4tya2dlu9a22h43ag) · [Cexplorer](https://cexplorer.io/pool/pool1xdgzul0qespnz56zzrckwf4hcryyql9ypc4tya2dlu9a22h43ag)
+
+## Post-quantum work
 
 **Start here:** [Post-quantum Cardano, today](https://github.com/cardanobikes/post-quantum-cardano): what can protect ADA from quantum computers now, what it costs, and what builtins would change.
 
@@ -37,5 +43,7 @@ All costs are measured with the `uplc-judge` from [improve.blue](https://github.
 - **plutus-ml-dsa-44** (ML-DSA-44 in Plutus V3): `cardanobikes-try2-20261210` (#57) was promoted at 28.6×. Others have built on it since.
 
 ## Credits
+
+This account was formerly **cardanochest**: improve.blue records, submission ids and the wallets' on-chain domain tags keep that name.
 
 The challenges, judge and cost model are by Ryun1 / improve.blue. Each repository lists the papers, specifications and people its work builds on. Research, code and measurements were done with Claude (Anthropic) as an AI assistant.
